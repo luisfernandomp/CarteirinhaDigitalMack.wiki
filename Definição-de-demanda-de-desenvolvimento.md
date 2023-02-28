@@ -14,8 +14,9 @@
 > R: Esse gerenciamento visa obter excelência na execução de todas as tarefas e procedimentos, tendo em mente que as dimensões da qualidade podem ser compreendidas como desempenho, confiabilidade, percepção, durabilidade, acessibilidade, características, conformidade e atendimento ao cliente.
 
 ## 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
-> R: Não entrega: O sistema atual de acesso com carteirinha física continuaria funcionando.
-> Falhas no desenvolvimento:
+> R: _Não entrega:_ 
+> - O sistema atual de acesso com carteirinha física continuaria funcionando.
+> _Falhas no desenvolvimento:_
 > - O sistema não permitir o acesso de usuários devidamente cadastrados e ativos.
 > - O sistema permitir o acesso de usuários inativos ou não cadastrados.
 > - Demora na liberação do acesso, o que pode resultar em filas e espera por parte dos usuários.
