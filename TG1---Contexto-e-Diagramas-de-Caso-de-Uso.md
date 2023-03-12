@@ -1,3 +1,7 @@
+## DIAGRAMAS DE CASO DE USO
+> ![Captura de tela 2023-03-12 141902](https://user-images.githubusercontent.com/53625024/224561140-1e7e4a0e-c5c9-4f88-83b5-a0701796f755.png)
+
+## CONTEXTO
 ## Quem é o ator primário e quem é (são) o(s) ator(es) secundário(s)? 
 > R: todos usuarios da universidade.
 
