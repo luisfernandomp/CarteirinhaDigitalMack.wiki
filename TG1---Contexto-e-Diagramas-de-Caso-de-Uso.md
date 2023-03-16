@@ -1,4 +1,4 @@
-## DIAGRAMAS DE CASO DE USO
+## DIAGRAMA DE CASO DE USO
 
 >![Captura de tela 2023-03-16 133123](https://user-images.githubusercontent.com/53625024/225688524-e5760870-944a-430f-beba-5e7b4dc4ac85.png)
 > * [Perguntas_Sobre_Desenvolvimento_De_Caso_De_Uso.pdf](https://github.com/luisfernandomp/CarteirinhaDigitalMack/files/10951511/Perguntas_Sobre_Desenvolvimento_De_Caso_De_Uso.pdf)
