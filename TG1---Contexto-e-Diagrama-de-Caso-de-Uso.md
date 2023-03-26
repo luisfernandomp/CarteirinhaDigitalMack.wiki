@@ -1,6 +1,6 @@
 ## DIAGRAMA DE CASO DE USO
 
-> ![Captura de tela 2023-03-16 133123](https://user-images.githubusercontent.com/53625024/225688986-805c0e29-5140-4dce-9ed6-385ec2d27e2e.png)
+> ![Captura de tela 2023-03-16 133123](https://user-images.githubusercontent.com/53625024/227787279-feb8d961-4f15-4ee9-b593-5ec447f49c47.png) 
 > * [Perguntas_Sobre_Desenvolvimento_De_Caso_De_Uso.pdf](https://github.com/luisfernandomp/CarteirinhaDigitalMack/files/10951511/Perguntas_Sobre_Desenvolvimento_De_Caso_De_Uso.pdf)
 > * [Diagrama Draw.io](https://viewer.diagrams.net/index.html?page-id=Zg76CsBtWx9PG7_Y20Ya&highlight=0000ff&edit=_blank&layers=1&nav=1&hide-pages=1#G1WaQY6bHPAKfsLM4mmGFXX3eP2L2sXaOM)
 
