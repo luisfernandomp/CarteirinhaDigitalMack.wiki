@@ -1,1 +1,1 @@
-<img width="618" alt="diagrama_classe" src="https://github.com/luisfernandomp/CarteirinhaDigitalMack/assets/53625024/d9b138ec-89a7-49f8-844f-66fde20ea9f4">
+<img width="789" alt="diagrama_classe" src="https://github.com/luisfernandomp/CarteirinhaDigitalMack/assets/53625024/46e8293d-49b3-414b-94f0-db74a07e4dae">
